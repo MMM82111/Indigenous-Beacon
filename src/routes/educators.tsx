@@ -53,6 +53,8 @@ function Educators() {
   const [role, setRole] = useState("");
   const [message, setMessage] = useState("");
   const [sent, setSent] = useState(false);
+  const [composed, setComposed] = useState("");
+  const [copied, setCopied] = useState(false);
 
   return (
     <>
@@ -231,11 +233,10 @@ function Educators() {
               onSubmit={(e) => {
                 e.preventDefault();
                 const subject = encodeURIComponent("Educator inquiry");
-                const body = encodeURIComponent(
-                  `${message}\n\n— ${name}${role ? `, ${role}` : ""}\nReply to: ${email}`,
-                );
-                window.location.href = `mailto:the-indigenous-beacon-ace6ceac@ctomail.io?subject=${subject}&body=${body}`;
+                const plain = `${message}\n\n— ${name}${role ? `, ${role}` : ""}\nReply to: ${email}`;
+                setComposed(plain);
                 setSent(true);
+                window.location.href = `mailto:the-indigenous-beacon-ace6ceac@ctomail.io?subject=${subject}&body=${encodeURIComponent(plain)}`;
               }}
               className="space-y-4 text-left"
             >
@@ -297,18 +298,41 @@ function Educators() {
                 </svg>
               </button>
               {sent && (
-                <p className="text-sm text-earth-light/85">
-                  Your email app should have opened with this message ready to
-                  send — press send there and it reaches us. If nothing opened,
-                  email{" "}
-                  <a
-                    className="font-medium text-turquoise underline underline-offset-2"
-                    href="mailto:the-indigenous-beacon-ace6ceac@ctomail.io"
+                <div className="space-y-3">
+                  <p className="text-sm text-earth-light/85">
+                    Your email app should have opened with this message ready to
+                    send — press send there and it reaches us. If nothing opened,
+                    copy the message below and email{" "}
+                    <a
+                      className="font-medium text-turquoise underline underline-offset-2"
+                      href="mailto:the-indigenous-beacon-ace6ceac@ctomail.io"
+                    >
+                      the-indigenous-beacon-ace6ceac@ctomail.io
+                    </a>{" "}
+                    directly.
+                  </p>
+                  <textarea
+                    readOnly
+                    rows={5}
+                    value={composed}
+                    aria-label="Your inquiry, ready to copy"
+                    className="w-full rounded-xl border border-earth/20 bg-cream px-4 py-2.5 font-mono text-sm text-earth"
+                  />
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      try {
+                        await navigator.clipboard.writeText(composed);
+                        setCopied(true);
+                      } catch {
+                        setCopied(false);
+                      }
+                    }}
+                    className="rounded-full border border-earth/20 px-5 py-2 text-sm font-medium text-earth transition-colors hover:bg-cream-dark"
                   >
-                    the-indigenous-beacon-ace6ceac@ctomail.io
-                  </a>{" "}
-                  directly.
-                </p>
+                    {copied ? "Copied" : "Copy message"}
+                  </button>
+                </div>
               )}
             </form>
           </div>
