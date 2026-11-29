@@ -211,14 +211,12 @@ function WriteForUsPage() {
               }
               title="Education &amp; Curriculum"
             >
-              <p>Resources for educators and learners:</p>
-              <ul className="list-disc pl-5 space-y-1">
-                <li>Lesson plans and teaching guides</li>
-                <li>Book reviews and recommended reading lists</li>
-                <li>Historical deep dives with classroom applications</li>
-                <li>Interviews with Native educators and scholars</li>
-                <li>Curriculum development and pedagogy</li>
-              </ul>
+              <p>
+                We do not publish lesson plans or curriculum packs yet, and we are
+                not commissioning them. What is genuinely useful to us right now:
+                a primary document you think deserves an explainer, or a
+                correction from a teacher who has used our work in a classroom.
+              </p>
             </GuidelineCard>
 
             <GuidelineCard
@@ -230,14 +228,11 @@ function WriteForUsPage() {
               }
               title="Video &amp; Multimedia"
             >
-              <p>Visual storytelling and documentary content:</p>
-              <ul className="list-disc pl-5 space-y-1">
-                <li>Short documentary films and video essays</li>
-                <li>Photo essays and visual journalism</li>
-                <li>Interview series and conversations</li>
-                <li>Animation and explainer content</li>
-                <li>Podcast episodes and audio storytelling</li>
-              </ul>
+              <p>
+                We do not publish video, photo essays or audio, and we have no
+                budget to commission any. Please do not pitch them to us yet — it
+                would waste your time, and we would rather tell you now.
+              </p>
             </GuidelineCard>
           </div>
         </div>

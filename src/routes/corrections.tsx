@@ -61,6 +61,8 @@ const LOG = [
     entries: [
       "Removed six invented staff profiles from our About page. “Maya Littlefeather”, “Joseph Black Owl”, “Leilani Whitehorse”, “Thomas Yellow Bird”, “Sage Morningstar” and “River Stonechild” do not exist; the names, job titles, tribal affiliations and awards were made up. The page now states that there is no newsroom.",
       "Removed a social handle (“@IndigenousBeacon”) from the About page. We do not know of an account by that name and will not list one until it exists.",
+      "Rewrote the “Our Story” and values sections of the About page, which described a “collective of Native journalists, educators and storytellers”, a “growing community of readers” and fact-checking “every story” — none of it true. They now describe what exists and what we are working toward.",
+      "Removed pitch categories on Write for Us for lesson plans, video and podcast episodes. We do not publish or commission any of them.",
       "Rewrote the four “content pillars” on the home page. They advertised documentary video, interview series, oral histories and curriculum packs — none of which we have. The page now lists what exists and says plainly what does not.",
     ],
   },
