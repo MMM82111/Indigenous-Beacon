@@ -121,31 +121,36 @@ function About() {
           <h2 className="section-heading mb-8 text-earth">Our Story</h2>
           <div className="space-y-5 text-lg leading-relaxed text-earth-light/80">
             <p>
-              The Indigenous Beacon was born from a simple but urgent realization:
-              the stories of Native American communities have been told by
-              outsiders for far too long. From history books to news headlines,
-              Indigenous perspectives have been filtered, distorted, or erased
-              entirely.
+              The Indigenous Beacon was started in 2026 for one narrow purpose: to
+              publish writing about Native nations that a reader can check. Where
+              we make a factual claim, it should trace to something you can open —
+              a statute, a court opinion, a government report, a land record.
             </p>
             <p>
-              Founded in 2026 by a collective of Native journalists, educators,
-              and storytellers, The Indigenous Beacon is a platform built on the
-              belief that the most authentic stories are those told by the people
-              who live them. We are committed to accurate, respectful, and
-              powerful storytelling that centers Indigenous voices and
-              experiences.
+              The reason is specific. A great deal of what gets published about
+              Native communities is written by outsiders and repeats figures
+              nobody can trace. We have done that ourselves: five of our own
+              pieces carried quotations and claims we could not support, and we
+              withdrew them. They are named, with the reasons, on our{" "}
+              <Link
+                to="/corrections"
+                className="font-medium text-turquoise-dark underline underline-offset-2"
+              >
+                corrections page
+              </Link>
+              .
             </p>
             <p>
-              Our name — The Indigenous Beacon — reflects our purpose: to be a
-              guiding light, illuminating the narratives that have been hidden,
-              overlooked, or misrepresented. We shine a light on Native
-              resilience, cultural richness, contemporary struggles, and the
-              ongoing fight for sovereignty and justice.
+              So we will not describe a newsroom we do not have. There is no paid
+              staff, no reporter on assignment, and no contributor budget. What
+              exists is eight published explainers and a written standard for how
+              a claim earns its place here.
             </p>
             <p>
-              Today, we serve a growing community of readers, educators, and
-              allies who understand that changing how stories are told is a
-              critical step toward building a more just and informed society.
+              What we are working toward is an editor with the authority to reject
+              a piece, and Native writers paid properly for their work. Until
+              both exist, this site will keep saying so on every page where it
+              matters.
             </p>
           </div>
         </div>
@@ -156,19 +161,19 @@ function About() {
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto mb-16 max-w-3xl text-center">
             <h2 className="section-heading mb-6 text-earth">
-              Our Mission &amp; Values
+              What we hold ourselves to
             </h2>
             <p className="text-lg leading-relaxed text-earth-light/85">
-              Everything we do is guided by our core principles — the values that
-              shape our journalism, our storytelling, and our relationship with
-              the communities we serve.
+              Not aspirations — the working rules the articles on this site are
+              supposed to meet. Where we fall short, the corrections page records
+              it.
             </p>
           </div>
 
           <div className="mx-auto grid max-w-4xl gap-4">
             <ValueCard
-              title="Native-Led Storytelling"
-              description="Indigenous voices must be at the center of Indigenous narratives. We prioritize Native writers, editors, photographers, and filmmakers in every story we tell."
+              title="Sources a reader can open"
+              description="Every figure should trace to a document we can name. Where we cannot name one, we describe the finding instead of quoting a number we cannot defend."
               icon={
                 <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15.042 21.672 13.684 16.6m0 0-2.51 2.225.569-9.47 5.227 7.917-3.286-.672Zm-7.518-.267A8.25 8.25 0 1 1 20.25 10.5M8.288 14.212A5.25 5.25 0 1 1 17.25 10.5" />
@@ -176,8 +181,8 @@ function About() {
               }
             />
             <ValueCard
-              title="Truth & Accuracy"
-              description="We hold ourselves to the highest journalistic standards, fact-checking every story and consulting with cultural experts to ensure accuracy and cultural sensitivity."
+              title="No quotation without a person"
+              description="We do not put words in anyone's mouth. A quote carries a named, on-the-record source we can produce — or it comes out of the piece."
               icon={
                 <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
@@ -185,8 +190,8 @@ function About() {
               }
             />
             <ValueCard
-              title="Educational Impact"
-              description="We create resources for K–12 and higher education that provide accurate, Indigenous-led perspectives on history, culture, and contemporary issues."
+              title="Corrections in public"
+              description="Corrections are dated and visible, and withdrawn pieces stay online with a notice. Deleting them would hide the record we are asking you to trust."
               icon={
                 <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342" />
@@ -194,8 +199,8 @@ function About() {
               }
             />
             <ValueCard
-              title="Community Accountability"
-              description="We are accountable to the communities we cover, building relationships of trust and respect with Native nations, organizations, and individuals."
+              title="Nobody works for free here"
+              description="We do not advertise contributor rates we cannot pay, and we do not ask Native writers to write for exposure. Until there is a budget, we say whose work you are reading."
               icon={
                 <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
@@ -203,8 +208,8 @@ function About() {
               }
             />
             <ValueCard
-              title="Resilience & Celebration"
-              description="We honor the strength and resilience of Native communities while also celebrating the beauty, joy, and cultural richness that has endured for millennia."
+              title="What we have not built"
+              description="No video, no podcast, no lesson plans, no curriculum packs. When any of those exists, we will describe it here — not before."
               icon={
                 <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15.362 5.214A8.252 8.252 0 0 1 12 21 8.25 8.25 0 0 1 6.038 7.048 8.287 8.287 0 0 0 9 9.6a8.983 8.983 0 0 1 3.361-6.867 8.21 8.21 0 0 0 3 2.48Z" />
@@ -277,7 +282,7 @@ function About() {
           <h2 className="section-heading mb-6 text-earth">Get in Touch</h2>
           <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-earth-light/85">
             Have a story idea, feedback, or want to collaborate? We'd love to
-            hear from you. Reach out to our team using the information below.
+            hear from you. Write to us using the information below.
           </p>
 
           <div className="grid gap-6 sm:grid-cols-3">
