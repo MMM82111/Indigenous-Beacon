@@ -18,6 +18,30 @@ export const Route = createFileRoute("/about")({
 });
 
 
+function ValueCard({
+  title,
+  description,
+  icon,
+}: {
+  title: string;
+  description: string;
+  icon: React.ReactNode;
+}) {
+  return (
+    <div className="flex gap-4 rounded-xl border border-earth/10 bg-white p-6 shadow-sm">
+      <div className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-turquoise/10 text-turquoise">
+        {icon}
+      </div>
+      <div>
+        <h3 className="mb-1 font-bold text-earth">{title}</h3>
+        <p className="text-sm leading-relaxed text-earth-light/85">
+          {description}
+        </p>
+      </div>
+    </div>
+  );
+}
+
 function About() {
   const [name, setContactName] = useState("");
   const [email, setContactEmail] = useState("");
