@@ -122,7 +122,7 @@ function NativeIdentityArticle() {
             Beyond the Stereotypes
           </h2>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
-            If you ask most Americans to picture a "Native American," they might describe someone from a 19th-century photograph — wearing feathers, living in a tipi, frozen in time. This image is so pervasive that non-Native people are often surprised to learn that 78% of Native Americans live outside of reservations, that we hold advanced degrees and run businesses, that we use smartphones and attend powwows and practice our religions in churches and longhouses alike.
+            If you ask most Americans to picture a "Native American," they might describe someone from a 19th-century photograph — wearing feathers, living in a tipi, frozen in time. This image is so pervasive that non-Native people are often surprised to learn that most Native Americans live outside reservations — by Census Bureau counts, roughly three in four, that we hold advanced degrees and run businesses, that we use smartphones and attend powwows and practice our religions in churches and longhouses alike.
           </p>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
             The gap between perception and reality is not accidental. It is the result of centuries of erasure, romanticization, and misrepresentation — a narrative that has been controlled by outsiders for far too long.
@@ -180,7 +180,7 @@ function NativeIdentityArticle() {
             Language, Culture, and the Work of Revitalization
           </h2>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
-            When colonization began, there were an estimated 300+ distinct Indigenous languages spoken across what is now the United States. Today, fewer than 150 remain, and many are critically endangered, with only a handful of fluent elders remaining.
+            When colonization began, several hundred distinct Indigenous languages were spoken across what is now the United States. Only a fraction of that number are still spoken today, and most of those are classified as endangered, some with only a handful of fluent elders left.
           </p>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
             But the story does not end there. Across Indian Country, language revitalization movements are growing. The Cherokee Nation operates one of the most successful language preservation programs in the country, with immersion schools, online courses, and a growing number of new fluent speakers. The Navajo Nation's Diné Language Teachers Association trains educators to teach Navajo in schools. The Wampanoag language, which had no living speakers in the 1990s, has been revived through decades of painstaking work with historical documents.

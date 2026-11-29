@@ -63,6 +63,8 @@ const LOG = [
       "Removed a social handle (“@IndigenousBeacon”) from the About page. We do not know of an account by that name and will not list one until it exists.",
       "Rewrote the “Our Story” and values sections of the About page, which described a “collective of Native journalists, educators and storytellers”, a “growing community of readers” and fact-checking “every story” — none of it true. They now describe what exists and what we are working toward.",
       "Removed pitch categories on Write for Us for lesson plans, video and podcast episodes. We do not publish or commission any of them.",
+      "Removed a sentence inside “Teaching Native History Beyond November” claiming we offer “free and licensed curriculum resources”. We do not.",
+      "Replaced four statistics we could not trace to a document with plain descriptions of the finding: a reservation-population percentage, two counts of Indigenous languages still spoken, and a Cherokee speaker figure. The 574-nation figure is now attributed to the Bureau of Indian Affairs recognition list.",
       "Rewrote the four “content pillars” on the home page. They advertised documentary video, interview series, oral histories and curriculum packs — none of which we have. The page now lists what exists and says plainly what does not.",
     ],
   },

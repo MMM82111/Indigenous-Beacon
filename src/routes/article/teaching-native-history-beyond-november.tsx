@@ -138,7 +138,7 @@ function TeachingNativeHistoryArticle() {
             </div>
             <div className="rounded-2xl border border-earth/10 bg-white p-6 shadow-sm">
               <h3 className="mb-2 text-lg font-bold text-earth">It flattens diversity.</h3>
-              <p className="text-base leading-relaxed text-earth-light/85">One November lesson cannot do justice to the diversity of 574 tribal nations. Students may learn about the Wampanoag in November and never encounter the Navajo, the Cherokee, the Lakota, or the dozens of other nations that shape contemporary Native America.</p>
+              <p className="text-base leading-relaxed text-earth-light/85">One November lesson cannot do justice to the diversity of the 574 tribal nations on the Bureau of Indian Affairs' current recognition list. Students may learn about the Wampanoag in November and never encounter the Navajo, the Cherokee, the Lakota, or the dozens of other nations that shape contemporary Native America.</p>
             </div>
             <div className="rounded-2xl border border-earth/10 bg-white p-6 shadow-sm">
               <h3 className="mb-2 text-lg font-bold text-earth">It invites stereotypes.</h3>
@@ -275,7 +275,16 @@ function TeachingNativeHistoryArticle() {
 
           <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8 text-center">
             <p className="text-sm italic text-earth-light/85">
-              The Indigenous Beacon offers free and licensed curriculum resources for K-12 and higher education.
+              We publish sourced explainers written to be read in a classroom — eight
+              of them so far. We do not yet offer lesson plans or curriculum packs.
+              If you teach,{" "}
+              <a
+                href="/educators"
+                className="font-medium text-turquoise-dark underline underline-offset-2"
+              >
+                tell us what your class needs
+              </a>
+              .
             </p>
           </div>
 

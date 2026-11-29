@@ -138,10 +138,10 @@ function LanguageRevitalization() {
             The Scale of the Loss
           </h2>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
-            Of the hundreds of Indigenous languages once spoken in what is now the United States, roughly 150 remain — and the vast majority are classified as endangered. Many now have only a handful of fluent speakers, most of them elders. When an elder passes without a younger speaker ready to take their place, a library of knowledge leaves with them.
+            Of the hundreds of Indigenous languages once spoken in what is now the United States, only a fraction are still spoken — and the vast majority of those are classified as endangered. Many now have only a handful of fluent speakers, most of them elders. When an elder passes without a younger speaker ready to take their place, a library of knowledge leaves with them.
           </p>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
-            The Cherokee Nation, one of the largest tribes in the country, has reported fewer than 2,000 fluent speakers — a fraction of its enrolled population. Others have far fewer. And some languages, long thought lost, are being brought back from written records alone.
+            The Cherokee Nation, one of the largest tribes in the country, has reported only a few thousand fluent speakers at most — a fraction of its enrolled population. Others have far fewer. And some languages, long thought lost, are being brought back from written records alone.
           </p>
           <hr className="my-10 border-earth/10" />
 
