@@ -57,6 +57,14 @@ const WITHDRAWN = [
 
 const LOG = [
   {
+    date: "23 November 2026",
+    entries: [
+      "Removed six invented staff profiles from our About page. “Maya Littlefeather”, “Joseph Black Owl”, “Leilani Whitehorse”, “Thomas Yellow Bird”, “Sage Morningstar” and “River Stonechild” do not exist; the names, job titles, tribal affiliations and awards were made up. The page now states that there is no newsroom.",
+      "Removed a social handle (“@IndigenousBeacon”) from the About page. We do not know of an account by that name and will not list one until it exists.",
+      "Rewrote the four “content pillars” on the home page. They advertised documentary video, interview series, oral histories and curriculum packs — none of which we have. The page now lists what exists and says plainly what does not.",
+    ],
+  },
+  {
     date: "22 November 2026",
     entries: [
       "Withdrew “5 Stories Mainstream Media Missed This Month”. Its five news items could not be verified.",

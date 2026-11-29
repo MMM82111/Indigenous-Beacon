@@ -17,58 +17,6 @@ export const Route = createFileRoute("/about")({
   }),
 });
 
-/* ─── Team Member Card ─── */
-
-function TeamCard({
-  name,
-  role,
-  bio,
-  initials,
-}: {
-  name: string;
-  role: string;
-  bio: string;
-  initials: string;
-}) {
-  return (
-    <article className="group rounded-2xl border border-earth/10 bg-white p-6 text-center shadow-sm transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
-      <div className="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-ochre/10 text-2xl font-bold text-ochre">
-        {initials}
-      </div>
-      <h3 className="text-lg font-bold text-earth">{name}</h3>
-      <p className="mb-3 text-sm font-medium text-turquoise">{role}</p>
-      <p className="text-sm leading-relaxed text-earth-light/85">{bio}</p>
-    </article>
-  );
-}
-
-/* ─── Value Card ─── */
-
-function ValueCard({
-  title,
-  description,
-  icon,
-}: {
-  title: string;
-  description: string;
-  icon: React.ReactNode;
-}) {
-  return (
-    <div className="flex gap-4 rounded-xl border border-earth/10 bg-white p-6 shadow-sm">
-      <div className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-turquoise/10 text-turquoise">
-        {icon}
-      </div>
-      <div>
-        <h3 className="mb-1 font-bold text-earth">{title}</h3>
-        <p className="text-sm leading-relaxed text-earth-light/85">
-          {description}
-        </p>
-      </div>
-    </div>
-  );
-}
-
-/* ─── About Page ─── */
 
 function About() {
   const [name, setContactName] = useState("");
@@ -243,54 +191,58 @@ function About() {
         </div>
       </section>
 
-      {/* ─────── Our Team ─────── */}
+      {/* ─────── Who Makes This ─────── */}
       <section className="section-padding bg-cream-dark">
-        <div className="mx-auto max-w-6xl">
-          <div className="mx-auto mb-16 max-w-3xl text-center">
-            <h2 className="section-heading mb-6 text-earth">Our Team</h2>
-            <p className="text-lg leading-relaxed text-earth-light/85">
-              The Indigenous Beacon is built by a dedicated team of Native
-              journalists, educators, storytellers, and media professionals.
+        <div className="mx-auto max-w-3xl">
+          <h2 className="section-heading mb-6 text-center text-earth">
+            Who makes this
+          </h2>
+          <div className="space-y-5 text-lg leading-relaxed text-earth-light/85">
+            <p>
+              <strong className="text-earth">
+                There is no newsroom here yet.
+              </strong>{" "}
+              The Indigenous Beacon is run by its founder. We have no employed
+              staff, no reporters on assignment, and no named editorial team — so
+              this page does not list any. Earlier versions of this page carried
+              six colleagues with names, job titles and credentials. None of those
+              people exist; the profiles were invented. We have removed them and
+              we are sorry they were ever published.
+            </p>
+            <p>
+              That has consequences you should weigh when you read us. Every
+              article currently live was written and checked by the same person,
+              which is how five pieces with quotations we could not support
+              reached this site. Those five are withdrawn and named on our{" "}
+              <Link
+                to="/corrections"
+                className="font-medium text-turquoise-dark underline underline-offset-2"
+              >
+                corrections page
+              </Link>
+              , along with the standard the remaining work is now held to.
+            </p>
+            <p>
+              What we want next is an editor with the standing to reject a piece,
+              and Native writers paid for their work. Neither exists yet. When
+              someone joins, they will be listed here under their own name, with
+              their own words and their own nation — not ours written for them.
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <TeamCard
-              name="Maya Littlefeather"
-              role="Editor-in-Chief"
-              bio="An enrolled member of the Cherokee Nation with over 15 years of experience in Indigenous journalism and media advocacy."
-              initials="ML"
-            />
-            <TeamCard
-              name="Joseph Black Owl"
-              role="Senior Reporter"
-              bio="Award-winning investigative journalist covering Native sovereignty, environmental justice, and federal policy from the Oceti Sakowin."
-              initials="JB"
-            />
-            <TeamCard
-              name="Leilani Whitehorse"
-              role="Education Director"
-              bio="Former high school history teacher and curriculum developer, dedicated to bringing accurate Indigenous perspectives into classrooms."
-              initials="LW"
-            />
-            <TeamCard
-              name="Thomas Yellow Bird"
-              role="Video Producer"
-              bio="Filmmaker and documentarian whose work has been featured at Sundance and the imagineNATIVE Film Festival."
-              initials="TY"
-            />
-            <TeamCard
-              name="Sage Morningstar"
-              role="Cultural Editor"
-              bio="Storyteller and oral historian preserving and sharing traditional knowledge from the Diné (Navajo) Nation."
-              initials="SM"
-            />
-            <TeamCard
-              name="River Stonechild"
-              role="Community Manager"
-              bio="Building bridges between the platform and Indigenous communities, ensuring our work serves those we represent."
-              initials="RS"
-            />
+          <div className="mt-10 rounded-2xl border border-earth/10 bg-white p-6">
+            <h3 className="mb-2 font-bold text-earth">Write to us instead</h3>
+            <p className="text-earth-light/85">
+              If you are a writer, editor, teacher or translator who wants to work
+              with us, or if something here is wrong,{" "}
+              <a
+                href="mailto:the-indigenous-beacon-ace6ceac@ctomail.io?subject=Working%20with%20The%20Indigenous%20Beacon"
+                className="font-medium text-turquoise-dark underline underline-offset-2"
+              >
+                email us
+              </a>
+              . We answer personally, and we do not promise payment we cannot make.
+            </p>
           </div>
         </div>
       </section>
@@ -332,8 +284,14 @@ function About() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
                 </svg>
               </div>
-              <h3 className="mb-1 font-bold text-earth">Social</h3>
-              <p className="text-sm text-earth-light/85">@IndigenousBeacon</p>
+              <h3 className="mb-1 font-bold text-earth">Follow</h3>
+              <p className="text-sm text-earth-light/85">
+                <a href="/rss.xml" className="text-turquoise-dark underline underline-offset-2">
+                  RSS feed
+                </a>{" "}
+                — we have no social accounts yet, and we will not list one until
+                it exists.
+              </p>
             </div>
           </div>
 

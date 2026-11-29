@@ -443,35 +443,34 @@ function Home() {
             What We Cover
           </span>
           <h2 className="section-heading mb-6 text-earth">
-            Four pillars of Indigenous storytelling
+            What we publish, and what we do not
           </h2>
           <p className="text-lg leading-relaxed text-earth-light/85">
-            From breaking news and investigative reports to ancestral stories and
-            classroom-ready resources — our content spans the full spectrum of
-            Native experience.
+            We are early, and we would rather tell you that than describe a
+            publication we have not built yet. Here is the honest list.
           </p>
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <ContentCard
             icon={<NewspaperIcon />}
-            title="Original Journalism"
-            description="In-depth reporting on Native nations, sovereignty, environmental justice, policy, and contemporary issues that mainstream media often overlooks or misrepresents."
+            title="Sourced explainers"
+            description="Law, policy and history explained from documents you can check yourself — statutes, court opinions and government reports. Eight pieces published so far."
           />
           <ContentCard
             icon={<StorytellingIcon />}
-            title="Cultural Storytelling"
-            description="Personal narratives, oral histories, and feature pieces that celebrate the richness, diversity, and resilience of Native cultures across Turtle Island."
-          />
-          <ContentCard
-            icon={<VideoIcon />}
-            title="Documentary &amp; Video"
-            description="Powerful visual storytelling — short films, interview series, and documentary features that bring Indigenous perspectives to life."
+            title="A visible record of our mistakes"
+            description="Corrections are dated and shown, and withdrawn pieces stay online with a notice. Our standards and our correction log are public."
           />
           <ContentCard
             icon={<EducationIcon />}
-            title="Educational Resources"
-            description="Native-led curriculum packs, lesson plans, and classroom materials for K–12 and higher education, aligned with accurate Indigenous scholarship."
+            title="For classrooms"
+            description="Our explainers are written to be read by students. Teachers and librarians can tell us what their curriculum needs — we read every message."
+          />
+          <ContentCard
+            icon={<VideoIcon />}
+            title="Not built yet"
+            description="No video, no podcast, no lesson plans, no curriculum packs. When any of those exists, this card will describe it instead of promising it."
           />
         </div>
       </section>
