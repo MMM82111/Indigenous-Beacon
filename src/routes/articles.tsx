@@ -10,8 +10,8 @@ export const Route = createFileRoute("/articles")({
         content:
           "Browse articles from The Indigenous Beacon — Native-led journalism, cultural storytelling, and educational resources.",
       },
+      { name: "og:type", content: "website" },
     ],
-    meta: [{ name: "og:type", content: "website" }],
     links: [{ rel: "canonical", href: "https://indigenousbeacon.com/articles" }],
   }),
 });
