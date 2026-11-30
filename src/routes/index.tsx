@@ -236,6 +236,59 @@ function NewsletterForm() {
   );
 }
 
+/* ─── The eight live articles, listed on the home page ─── */
+
+const LIVE_ARTICLES = [
+  {
+    slug: "/article/why-we-exist",
+    kicker: "About this site",
+    title: "Why The Indigenous Beacon Exists",
+    line: "What this site is for, what it is not, and what it is trying to do that mainstream coverage does not.",
+  },
+  {
+    slug: "/article/what-does-it-mean-to-be-native-today",
+    kicker: "Culture & Identity",
+    title: "What Does It Mean to Be Native Today?",
+    line: "An introduction to the complexity, diversity and resilience of contemporary Native American identity.",
+  },
+  {
+    slug: "/article/land-back-what-it-really-means",
+    kicker: "Policy Explainer",
+    title: "Land Back: What It Really Means",
+    line: "The movement to return land to Indigenous stewardship — what it is, what it is not, and the returns that are documented.",
+  },
+  {
+    slug: "/article/teaching-native-history-beyond-november",
+    kicker: "Education",
+    title: "Teaching Native History Beyond November",
+    line: "How teachers can put Indigenous perspectives into the classroom all year, with sources a school board can check.",
+  },
+  {
+    slug: "/article/indigenous-language-revitalization",
+    kicker: "Language",
+    title: "Speaking the Language Home",
+    line: "Communities reviving languages that were forced into silence, and what the work actually takes.",
+  },
+  {
+    slug: "/article/native-food-sovereignty",
+    kicker: "Culture & Storytelling",
+    title: "The Three Sisters Return: Native Food Sovereignty",
+    line: "Seed rematriation and community gardens — rebuilding food systems that nourish both people and land.",
+  },
+  {
+    slug: "/article/icwa-after-brackeen",
+    kicker: "Law & Sovereignty",
+    title: "ICWA After Brackeen",
+    line: "The Indian Child Welfare Act survived the Supreme Court in 2023. Here is what it requires of state agencies.",
+  },
+  {
+    slug: "/article/indian-boarding-schools-federal-record",
+    kicker: "History",
+    title: "What the Federal Record Shows About Boarding Schools",
+    line: "408 schools, 431 sites, more than 500 documented child deaths at 19 of them — from the government's own investigation.",
+  },
+];
+
 /* ─── Home Page Component ─── */
 
 function Home() {
@@ -472,6 +525,50 @@ function Home() {
             title="Not built yet"
             description="No video, no podcast, no lesson plans, no curriculum packs. When any of those exists, this card will describe it instead of promising it."
           />
+        </div>
+      </section>
+
+      {/* ─────── Read Section ─────── */}
+      <section id="read" className="section-padding bg-cream-dark">
+        <div className="mx-auto max-w-6xl">
+          <div className="mx-auto mb-12 max-w-3xl text-center">
+            <span className="mb-4 inline-block rounded-full bg-turquoise/10 px-4 py-1 text-xs font-semibold tracking-widest uppercase text-turquoise">
+              Read
+            </span>
+            <h2 className="section-heading mb-4 text-earth">
+              Eight pieces, all of them sourced
+            </h2>
+            <p className="text-lg leading-relaxed text-earth-light/85">
+              Every explainer below was checked against the document it cites —
+              and where a figure could not be traced, we say so in the text
+              instead of printing the number.
+            </p>
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2">
+            {LIVE_ARTICLES.map((a) => (
+              <Link
+                key={a.slug}
+                to={a.slug}
+                className="group flex flex-col rounded-2xl border border-earth/10 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+              >
+                <span className="mb-2 text-xs font-semibold tracking-widest uppercase text-ochre-ink">
+                  {a.kicker}
+                </span>
+                <h3 className="mb-2 font-serif text-lg font-bold text-earth transition-colors group-hover:text-ochre-ink">
+                  {a.title}
+                </h3>
+                <p className="text-sm leading-relaxed text-earth-light/85">
+                  {a.line}
+                </p>
+              </Link>
+            ))}
+          </div>
+          <p className="mt-10 text-center text-sm text-earth-light/85">
+            <Link to="/articles" className="font-medium text-turquoise underline underline-offset-2">
+              All articles, including the five we withdrew
+            </Link>{" "}
+            — each one listed with the reason it came down.
+          </p>
         </div>
       </section>
 

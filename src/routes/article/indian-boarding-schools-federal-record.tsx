@@ -103,7 +103,7 @@ function BoardingSchoolsRecord() {
             408 schools. 431 sites. More than 500 documented child deaths at 19 of them. The government's own investigation put the numbers on the record — here is what it found, and what it did not finish.
           </p>
           <div className="flex items-center justify-center gap-4 text-sm text-earth-light/85">
-            <span>The Indigenous Beacon Editorial Team</span>
+            <span>The Indigenous Beacon — one writer, no newsroom</span>
             <span aria-hidden="true">·</span>
             <time dateTime="2026-11-09">November 9, 2026</time>
           </div>

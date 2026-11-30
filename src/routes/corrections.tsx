@@ -60,6 +60,7 @@ const LOG = [
     date: "30 November 2026",
     entries: [
       "Removed a testimonial from the home page. It was a quote praising this site, attributed to “The Indigenous Beacon Editorial Team” and signed with the initials “TB”. There is no editorial team and nobody said it. The space now carries the sourcing rule the site is meant to run on.",
+      "Changed the byline on all eight live articles. Each was credited to “The Indigenous Beacon Editorial Team”, which does not exist — the About page says so. They now read “The Indigenous Beacon — one writer, no newsroom”, which is true.",
     ],
   },
   {

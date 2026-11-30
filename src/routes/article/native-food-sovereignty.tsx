@@ -103,7 +103,7 @@ function FoodSovereignty() {
             From seed rematriation to community gardens, Native communities are rebuilding food systems that nourish both people and land.
           </p>
           <div className="flex items-center justify-center gap-4 text-sm text-earth-light/85">
-            <span>The Indigenous Beacon Editorial Team</span>
+            <span>The Indigenous Beacon — one writer, no newsroom</span>
             <span aria-hidden="true">·</span>
             <time dateTime="2026-08-27">August 27, 2026</time>
           </div>

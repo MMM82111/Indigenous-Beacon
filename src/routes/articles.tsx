@@ -80,7 +80,7 @@ function ArticlesPage() {
       excerpt:
         "A Native-led platform for truth, told by those who live it. Our launch story about why Indigenous representation in media matters.",
       category: "Announcement",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 15, 2026",
       featured: true,
     },
@@ -90,7 +90,7 @@ function ArticlesPage() {
       excerpt:
         "An exploration of the complexity, diversity, and resilience of contemporary Native American identity — beyond the stereotypes.",
       category: "Culture & Identity",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 16, 2026",
     },
     {
@@ -99,7 +99,7 @@ function ArticlesPage() {
       excerpt:
         "A policy explainer on the movement to return land to Indigenous stewardship — what it is, what it isn't, and where it's winning.",
       category: "Policy Explainer",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 16, 2026",
     },
     {
@@ -108,7 +108,7 @@ function ArticlesPage() {
       excerpt:
         "This article has been withdrawn. It contained quotations and claims we could not verify against any source, and we removed it rather than leave it standing.",
       category: "Culture & Storytelling",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 16, 2026",
     },
     {
@@ -117,7 +117,7 @@ function ArticlesPage() {
       excerpt:
         "This article has been withdrawn. It described five recent news events in specific detail and we could not verify any of them against a source, and we removed it rather than leave it standing.",
       category: "Reporting & News",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 16, 2026",
     },
     {
@@ -126,7 +126,7 @@ function ArticlesPage() {
       excerpt:
         "How educators can integrate Indigenous perspectives into the classroom year-round — a practical guide for K-12 and beyond.",
       category: "Education & Curriculum",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 16, 2026",
     },
     {
@@ -135,7 +135,7 @@ function ArticlesPage() {
       excerpt:
         "This article has been withdrawn. It contained quotations and claims we could not verify against any source, and we removed it rather than leave it standing.",
       category: "Reporting & News",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 16, 2026",
     },
     {
@@ -144,7 +144,7 @@ function ArticlesPage() {
       excerpt:
         "This article has been withdrawn. It contained quotations and claims we could not verify against any source, and we removed it rather than leave it standing.",
       category: "Reporting & News",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 2026",
     },
     {
@@ -153,7 +153,7 @@ function ArticlesPage() {
       excerpt:
         "This article has been withdrawn. It contained quotations and claims we could not verify against any source, and we removed it rather than leave it standing.",
       category: "Reporting & News",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "July 2026",
     },
     {
@@ -162,7 +162,7 @@ function ArticlesPage() {
       excerpt:
         "Across Indian Country, communities are reviving languages once forced into silence — through immersion schools, master–apprentice programs, and technology.",
       category: "Culture & Storytelling",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "August 27, 2026",
     },
     {
@@ -171,7 +171,7 @@ function ArticlesPage() {
       excerpt:
         "408 schools across 37 states. Over 500 documented child deaths at 19 of them. What the Interior Department's own investigation found — and what it did not finish.",
       category: "History & Policy",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "November 9, 2026",
     },
     {
@@ -180,7 +180,7 @@ function ArticlesPage() {
       excerpt:
         "The Indian Child Welfare Act survived the Supreme Court in 2023. What the law actually requires of state agencies — and which questions the Court never answered.",
       category: "Law & Sovereignty",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "November 9, 2026",
     },
     {
@@ -189,7 +189,7 @@ function ArticlesPage() {
       excerpt:
         "From seed rematriation to community gardens, Native communities are rebuilding food systems that nourish both people and land — reclaiming the right to define their own foodways.",
       category: "Culture & Storytelling",
-      author: "The Indigenous Beacon Editorial Team",
+      author: "The Indigenous Beacon — one writer, no newsroom",
       date: "August 27, 2026",
     },
   ];

@@ -101,7 +101,7 @@ function TeachingNativeHistoryArticle() {
             How educators can integrate Indigenous perspectives into the classroom year-round.
           </p>
           <div className="flex items-center justify-center gap-4 text-sm text-earth-light/85">
-            <span>The Indigenous Beacon Editorial Team</span>
+            <span>The Indigenous Beacon — one writer, no newsroom</span>
             <span aria-hidden="true">·</span>
             <time dateTime="2026-07-16">July 16, 2026</time>
           </div>

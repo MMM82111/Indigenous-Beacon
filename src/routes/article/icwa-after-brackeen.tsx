@@ -103,7 +103,7 @@ function IcwaAfterBrackeen() {
             The Indian Child Welfare Act survived the Supreme Court in 2023. Here is what the law actually requires of state agencies — and which questions the Court never answered.
           </p>
           <div className="flex items-center justify-center gap-4 text-sm text-earth-light/85">
-            <span>The Indigenous Beacon Editorial Team</span>
+            <span>The Indigenous Beacon — one writer, no newsroom</span>
             <span aria-hidden="true">·</span>
             <time dateTime="2026-11-09">November 9, 2026</time>
           </div>

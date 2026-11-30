@@ -94,7 +94,7 @@ function WhyWeExistArticle() {
             A Native-led platform for truth, told by those who live it.
           </p>
           <div className="flex items-center justify-center gap-4 text-sm text-earth-light/85">
-            <span>The Indigenous Beacon Editorial Team</span>
+            <span>The Indigenous Beacon — one writer, no newsroom</span>
             <span aria-hidden="true">·</span>
             <time dateTime="2026-07-15">July 15, 2026</time>
           </div>
@@ -311,12 +311,13 @@ function WhyWeExistArticle() {
 
           <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8 text-center">
             <p className="mb-1 text-lg font-bold text-earth">
-              — The Indigenous Beacon Editorial Team
+              — The Indigenous Beacon
             </p>
             <p className="text-sm italic text-earth-light/85">
               The Indigenous Beacon is a Native-led digital media and education
-              platform. Our work is supported by members, educational licensing,
-              and foundation grants.
+              platform. It has no members, no licensing deals and no grants yet.
+              It runs on one-off contributions and on the time of the person who
+              writes it.
             </p>
           </div>
 
