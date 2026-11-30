@@ -468,8 +468,8 @@ function Home() {
               </div>
               <h3 className="mb-2 text-xl font-bold text-white">Educate</h3>
               <p className="text-cream-dark/70">
-                Provide accurate, Indigenous-led curriculum materials for
-                educators and lifelong learners.
+                Explain the law, history and policy behind the headlines, sourced
+                well enough for a teacher to put in front of a class.
               </p>
             </div>
 
@@ -621,7 +621,7 @@ function Home() {
           <NewsletterForm />
 
           <p className="mt-4 text-sm text-earth-light/50">
-            No spam. Unsubscribe anytime. We respect your inbox.
+            The list is not connected yet, so nothing is being sent and no address is being stored.
           </p>
 
           {/* Support options — one-time contributions */}
@@ -644,10 +644,12 @@ function Home() {
               </div>
               <ul className="mb-6 flex-1 space-y-2 text-left text-sm text-earth-light/85">
                 <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Ad-free reading
+                  <span className="mt-0.5 text-ochre">✦</span> Pays part of the hours
+                  spent checking one piece against its sources
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Monthly newsletter
+                  <span className="mt-0.5 text-ochre">✦</span> Buys no access — the site
+                  is free and carries no ads
                 </li>
               </ul>
               <div className="flex flex-col items-center gap-2">
@@ -664,9 +666,6 @@ function Home() {
             </div>
 
             <div className="relative flex flex-col rounded-2xl border-2 border-turquoise bg-white p-6 shadow-md">
-              <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-turquoise px-4 py-1 text-xs font-semibold text-white">
-                Popular
-              </span>
               <h3 className="mb-2 text-lg font-bold text-earth">Beacon</h3>
               <div className="mb-4">
                 <p className="text-2xl font-bold text-turquoise">$15</p>
@@ -674,13 +673,12 @@ function Home() {
               </div>
               <ul className="mb-6 flex-1 space-y-2 text-left text-sm text-earth-light/85">
                 <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Everything in Supporter
+                  <span className="mt-0.5 text-ochre">✦</span> Pays more of that
+                  checking time
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Exclusive deep dives
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Live Q&amp;A access
+                  <span className="mt-0.5 text-ochre">✦</span> Buys no access either —
+                  same site, same articles
                 </li>
               </ul>
               <div className="flex flex-col items-center gap-2">
@@ -704,13 +702,12 @@ function Home() {
               </div>
               <ul className="mb-6 flex-1 space-y-2 text-left text-sm text-earth-light/85">
                 <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Everything in Beacon
+                  <span className="mt-0.5 text-ochre">✦</span> The largest single amount
+                  we ask for
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Educational licensing
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="mt-0.5 text-ochre">✦</span> Event invitations
+                  <span className="mt-0.5 text-ochre">✦</span> Still buys no access — it
+                  pays for the next article
                 </li>
               </ul>
               <div className="flex flex-col items-center gap-2">
@@ -726,6 +723,12 @@ function Home() {
               </div>
             </div>
           </div>
+          <p className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-earth-light/85">
+            None of these are memberships, and none of them unlock anything.
+            There is no members' area, no newsletter, no events and no licensing
+            yet. If any of that changes, this page will say so before it says
+            anything else.
+          </p>
         </div>
       </section>
 

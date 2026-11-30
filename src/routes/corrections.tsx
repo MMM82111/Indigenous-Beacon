@@ -61,6 +61,10 @@ const LOG = [
     entries: [
       "Removed a testimonial from the home page. It was a quote praising this site, attributed to “The Indigenous Beacon Editorial Team” and signed with the initials “TB”. There is no editorial team and nobody said it. The space now carries the sourcing rule the site is meant to run on.",
       "Changed the byline on all eight live articles. Each was credited to “The Indigenous Beacon Editorial Team”, which does not exist — the About page says so. They now read “The Indigenous Beacon — one writer, no newsroom”, which is true.",
+      "Removed the benefit lists from the three contribution tiers. They promised ad-free reading, a monthly newsletter, exclusive deep dives, live Q&A access, educational licensing and event invitations — none of which exist. The tiers now say what a contribution pays for and state plainly that it unlocks nothing.",
+      "Removed the “Popular” badge from the $15 tier. We have no basis for calling it popular.",
+      "Changed a home-page mission card that promised “Indigenous-led curriculum materials”. We do not produce curriculum; the card now describes the explainers we do publish.",
+      "Corrected the newsletter line “No spam. Unsubscribe anytime.” There is no list and no unsubscribe, because the form is not connected to a database yet. It now says so.",
     ],
   },
   {
