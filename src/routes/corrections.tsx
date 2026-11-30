@@ -57,6 +57,12 @@ const WITHDRAWN = [
 
 const LOG = [
   {
+    date: "30 November 2026",
+    entries: [
+      "Removed a testimonial from the home page. It was a quote praising this site, attributed to “The Indigenous Beacon Editorial Team” and signed with the initials “TB”. There is no editorial team and nobody said it. The space now carries the sourcing rule the site is meant to run on.",
+    ],
+  },
+  {
     date: "23 November 2026",
     entries: [
       "Removed six invented staff profiles from our About page. “Maya Littlefeather”, “Joseph Black Owl”, “Leilani Whitehorse”, “Thomas Yellow Bird”, “Sage Morningstar” and “River Stonechild” do not exist; the names, job titles, tribal affiliations and awards were made up. The page now states that there is no newsroom.",

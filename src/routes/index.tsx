@@ -475,22 +475,25 @@ function Home() {
         </div>
       </section>
 
-      {/* ─────── Testimonial / Quote Section ─────── */}
+      {/* ─────── Editorial Rule Section ─────── */}
       <section className="section-padding bg-cream-dark">
         <div className="mx-auto max-w-4xl text-center">
           <QuoteIcon />
           <blockquote className="mx-auto max-w-3xl">
             <p className="text-2xl font-serif italic leading-relaxed text-earth sm:text-3xl">
-              When we tell our own stories, we reclaim our history. The Indigenous
-              Beacon is a vessel for that truth — a light shining on the
-              narratives that have been hidden for too long.
+              No figure and no quotation goes on this site unless we can point to
+              the document it came from. When we cannot find that document, we
+              describe what is known instead of dressing it up as a number.
             </p>
           </blockquote>
           <div className="mt-8">
-            <div className="mx-auto h-12 w-12 rounded-full bg-ochre/20 flex items-center justify-center text-ochre font-bold text-lg">
-              TB
-            </div>
-            <p className="mt-4 font-semibold text-earth">— The Indigenous Beacon Editorial Team</p>
+            <p className="font-semibold text-earth">— The rule this site runs on</p>
+            <p className="mt-2 text-sm text-earth-light/85">
+              We wrote it after publishing things we could not source.{" "}
+              <a href="/corrections" className="underline hover:text-ochre">
+                Every correction is logged here.
+              </a>
+            </p>
           </div>
         </div>
       </section>
