@@ -135,8 +135,8 @@ function WriteForUsPage() {
               We are also open to pitches from non-Native writers who can
               demonstrate deep expertise, meaningful relationships with the
               communities they cover, and a commitment to Indigenous-led
-              storytelling. In all cases, our editorial team — which is
-              Native-led — makes the final decision on fit and framing.
+              storytelling. There is no editorial team here: one person reads
+              every pitch and makes the call on fit and framing.
             </p>
             <p>
               We especially encourage pitches from emerging writers, students,
@@ -155,8 +155,9 @@ function WriteForUsPage() {
               Editorial Focus Areas
             </h2>
             <p className="text-lg leading-relaxed text-earth-light/85">
-              We publish across four interconnected content pillars. Your pitch
-              should align with one or more of these areas.
+              These are the four areas people pitch us about. Read what we can
+              actually do with each before you write — two of them we are not
+              taking right now.
             </p>
           </div>
 
@@ -270,8 +271,9 @@ function WriteForUsPage() {
                     connection to the story or community you're pitching.
                   </li>
                   <li>
-                    <strong>Format</strong> — Are you proposing a written
-                    article, photo essay, video, or multimedia piece?
+                    <strong>Format</strong> — We only publish written articles
+                    at the moment, so tell us roughly what length you have in
+                    mind.
                   </li>
                   <li>
                     <strong>Length</strong> — Preferred word count or runtime.
@@ -331,16 +333,21 @@ function WriteForUsPage() {
                     Today it is not.
                   </li>
                   <li>
-                    <strong>Drafting</strong> — You write the piece. We offer
-                    editorial guidance and support throughout.
+                    <strong>Drafting</strong> — You write the piece. The same
+                    person who read your pitch reads the draft and tells you
+                    plainly what is not working.
                   </li>
                   <li>
-                    <strong>Cultural review</strong> — When relevant, pieces are
-                    reviewed by cultural experts for accuracy and sensitivity.
+                    <strong>Review</strong> — Nobody else checks the draft. We
+                    have no cultural reviewers, no fact-checkers and no second
+                    reader, and we will not pretend otherwise. Anything you
+                    publish here carries your name and our checking, and that is
+                    all.
                   </li>
                   <li>
-                    <strong>Publication</strong> — Your work is published and
-                    promoted across our platforms.
+                    <strong>Publication</strong> — Your work goes up on this
+                    site and into the RSS feed. We have no social accounts, so we
+                    cannot promise it will be seen.
                   </li>
                 </ol>
               </div>

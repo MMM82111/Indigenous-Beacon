@@ -65,6 +65,8 @@ const LOG = [
       "Removed the “Popular” badge from the $15 tier. We have no basis for calling it popular.",
       "Changed a home-page mission card that promised “Indigenous-led curriculum materials”. We do not produce curriculum; the card now describes the explainers we do publish.",
       "Corrected the newsletter line “No spam. Unsubscribe anytime.” There is no list and no unsubscribe, because the form is not connected to a database yet. It now says so.",
+      "Corrected the Write for Us page, which promised things we do not have: an “editorial team” that decides on pitches, review of drafts by “cultural experts”, and publication “promoted across our platforms”. There is no team, no cultural reviewer and no platform to promote on. The page now says one person reads every pitch and draft, and that nothing beyond this site and its RSS feed will happen to your work.",
+      "Narrowed the pitch format on Write for Us. It asked whether you were proposing “a written article, photo essay, video, or multimedia piece” while the same page said we do not publish video or audio.",
     ],
   },
   {
