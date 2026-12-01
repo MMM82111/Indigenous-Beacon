@@ -259,9 +259,9 @@ function NativeIdentityArticle() {
                 <span className="text-ochre-light">✦</span> The Indigenous Beacon
               </Link>
               <p className="mt-3 max-w-sm text-sm leading-relaxed text-cream-dark/60">
-                A Native-led digital media and education platform amplifying
-                Indigenous voices through original journalism, storytelling, and
-                educational resources.
+                A Native-led publication explaining Native American history, policy
+                and life today — reported from sources you can check, and corrected
+                in public when we get it wrong.
               </p>
             </div>
             <div>

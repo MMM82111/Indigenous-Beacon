@@ -8,7 +8,7 @@ export const Route = createFileRoute("/articles")({
       {
         name: "description",
         content:
-          "Browse articles from The Indigenous Beacon — Native-led journalism, cultural storytelling, and educational resources.",
+          "Every published piece from The Indigenous Beacon: eight sourced articles on Native history, law and life today — plus the five we withdrew, and why.",
       },
       { name: "og:type", content: "website" },
     ],
@@ -326,9 +326,9 @@ function ArticlesPage() {
                 <span className="text-ochre-light">✦</span> The Indigenous Beacon
               </Link>
               <p className="mt-3 max-w-sm text-sm leading-relaxed text-cream-dark/60">
-                A Native-led digital media and education platform amplifying
-                Indigenous voices through original journalism, storytelling, and
-                educational resources.
+                A Native-led publication explaining Native American history, policy
+                and life today — reported from sources you can check, and corrected
+                in public when we get it wrong.
               </p>
             </div>
             <div>

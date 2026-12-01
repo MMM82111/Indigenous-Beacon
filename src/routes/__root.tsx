@@ -22,7 +22,7 @@ export const Route = createRootRoute({
       {
         name: "og:description",
         content:
-          "A digital media and education platform amplifying Native American voices through original journalism, storytelling, and educational resources.",
+          "A Native-led publication explaining Native American history, policy and life today — reported from primary sources, and corrected in public.",
       },
       { name: "twitter:card", content: "summary_large_image" },
       {

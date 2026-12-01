@@ -168,14 +168,14 @@ function WhyWeExistArticle() {
             </strong>
           </p>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
-            We are a digital media and education platform rooted in Indigenous
-            perspectives. Our journalism covers sovereignty, policy,
-            environmental justice, and the issues that shape contemporary Native
-            life. Our storytelling celebrates the artists, language keepers,
-            chefs, filmmakers, and innovators carrying traditions forward. Our
-            educational resources give teachers and students access to accurate,
-            Native-authored curriculum materials that too often remain absent
-            from American classrooms.
+            We are a publication rooted in Indigenous perspectives. Our
+            journalism covers sovereignty, policy, environmental justice, and the
+            issues that shape contemporary Native life. Our storytelling covers
+            the artists, language keepers, chefs and innovators carrying
+            traditions forward. We do not produce curriculum materials — that is
+            the part of this we have not built. What a teacher can use today is
+            the sourcing: every piece names the document, report or court record
+            behind it, so it can be checked and handed to a class.
           </p>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
             We are not here to replace existing Native media — organizations like
@@ -353,9 +353,9 @@ function WhyWeExistArticle() {
                 <span className="text-ochre-light">✦</span> The Indigenous Beacon
               </Link>
               <p className="mt-3 max-w-sm text-sm leading-relaxed text-cream-dark/60">
-                A Native-led digital media and education platform amplifying
-                Indigenous voices through original journalism, storytelling, and
-                educational resources.
+                A Native-led publication explaining Native American history, policy
+                and life today — reported from sources you can check, and corrected
+                in public when we get it wrong.
               </p>
             </div>
             <div>

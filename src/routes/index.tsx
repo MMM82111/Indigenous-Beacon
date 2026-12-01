@@ -381,9 +381,9 @@ function Home() {
             <span className="text-ochre">Beacon</span>
           </h1>
           <p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed text-earth-light/80 sm:text-xl">
-            Amplifying Native American voices through original journalism,
-            cultural storytelling, and educational resources — illuminating
-            history, celebrating resilience, and shaping a more informed future.
+            Explaining Native American history, policy and life today —
+            reported from sources you can check, and corrected in public when
+            we get it wrong.
           </p>
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <a
@@ -610,12 +610,13 @@ function Home() {
             Get Involved
           </span>
           <h2 className="section-heading mb-6 text-earth">
-            Join the Beacon community
+            Get new pieces by email
           </h2>
           <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-earth-light/85">
-            Be the first to know about new stories, educational resources, and
-            events. Sign up to receive our newsletter and learn how you can
-            support Indigenous-led media.
+            There is no newsletter yet. The form below is built but not
+            connected to a list, so it will tell you so and offer to add you by
+            hand. We are not running events either — when there is anything to
+            announce, it will be here first.
           </p>
 
           <NewsletterForm />
@@ -742,9 +743,9 @@ function Home() {
                 <span className="text-ochre-light">✦</span> The Indigenous Beacon
               </a>
               <p className="mt-3 max-w-sm text-sm leading-relaxed text-cream-dark/60">
-                A Native-led digital media and education platform amplifying
-                Indigenous voices through original journalism, storytelling, and
-                educational resources.
+                A Native-led publication explaining Native American history, policy
+                and life today — reported from sources you can check, and corrected
+                in public when we get it wrong.
               </p>
             </div>
 
