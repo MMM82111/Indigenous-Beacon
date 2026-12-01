@@ -67,6 +67,9 @@ const LOG = [
       "Corrected the newsletter line “No spam. Unsubscribe anytime.” There is no list and no unsubscribe, because the form is not connected to a database yet. It now says so.",
       "Corrected the Write for Us page, which promised things we do not have: an “editorial team” that decides on pitches, review of drafts by “cultural experts”, and publication “promoted across our platforms”. There is no team, no cultural reviewer and no platform to promote on. The page now says one person reads every pitch and draft, and that nothing beyond this site and its RSS feed will happen to your work.",
       "Narrowed the pitch format on Write for Us. It asked whether you were proposing “a written article, photo essay, video, or multimedia piece” while the same page said we do not publish video or audio.",
+      "Removed “educational resources” from the footer of every page, from the home-page hero, from the site’s social preview description and from the articles index description. We do not produce any. The footer now says what we actually do: explain Native American history, policy and life today from sources a reader can check.",
+      "Corrected “Why We Exist”, which claimed our “educational resources give teachers and students access to accurate, Native-authored curriculum materials”. There are no such materials. The piece now says so and points a teacher at the sourcing instead.",
+      "Corrected the home-page newsletter section, which promised “new stories, educational resources, and events” and invited readers to “sign up to receive our newsletter”. There is no newsletter and there are no events; the section now says that plainly and explains what the form does.",
     ],
   },
   {
