@@ -222,9 +222,9 @@ function IcwaAfterBrackeen() {
               Sources
             </h3>
             <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
-              <li>· National Indian Child Welfare Association, “What is ICWA?” — https://www.nicwa.org/what-is-icwa/</li>
-              <li>· <em>Haaland v. Brackeen</em>, 599 U.S. 255 (2023) — https://en.wikipedia.org/wiki/Haaland_v._Brackeen</li>
-              <li>· Indian Child Welfare Act of 1978, 25 U.S.C. § 1901 et seq. (definition of “Indian child” at § 1903)</li>
+              <li>· <a href="https://www.nicwa.org/what-is-icwa/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">National Indian Child Welfare Association, “What is ICWA?”</a></li>
+              <li>· <em><a href="https://www.law.cornell.edu/supremecourt/text/21-376" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Haaland v. Brackeen</a></em>, 599 U.S. 255 (2023) — the Court’s opinion, via Cornell’s Legal Information Institute</li>
+              <li>· <a href="https://www.law.cornell.edu/uscode/text/25/1901" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Indian Child Welfare Act of 1978, 25 U.S.C. § 1901</a> et seq. (definition of “Indian child” at § 1903)</li>
             </ul>
             <p className="mt-4 text-xs italic text-earth-light/50">
               This article is part of The Indigenous Beacon’s Law &amp; Sovereignty series. Where the effect of a ruling is a matter of legal interpretation rather than a holding of the Court, we say so.

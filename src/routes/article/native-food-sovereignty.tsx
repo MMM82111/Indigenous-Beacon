@@ -194,11 +194,11 @@ function FoodSovereignty() {
               Further Reading & Sources
             </h3>
             <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
-              <li>· Native American Food Sovereignty Alliance — Indigenous food systems advocacy and education</li>
-              <li>· Intertribal Agriculture Council — supporting Native producers and regenerative agriculture</li>
-              <li>· White Earth Land Recovery Project — seed saving and food sovereignty in Anishinaabe country</li>
+              <li>· <a href="https://nativefoodalliance.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Native American Food Sovereignty Alliance</a> — Indigenous food systems advocacy and education</li>
+              <li>· <a href="https://www.indianag.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Intertribal Agriculture Council</a> — supporting Native producers and regenerative agriculture</li>
+              <li>· <a href="https://nativeharvest.com/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">White Earth Land Recovery Project</a> — seed saving and food sovereignty in Anishinaabe country</li>
               <li>· Seed Rematriation / Sierra Seeds — returning ancestral seeds to Indigenous communities</li>
-              <li>· First Nations Development Institute — research and reports on Native food systems</li>
+              <li>· <a href="https://www.firstnations.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">First Nations Development Institute</a> — research and reports on Native food systems</li>
             </ul>
             <p className="mt-4 text-xs italic text-earth-light/50">
               This article is part of The Indigenous Beacon's Culture & Storytelling series.

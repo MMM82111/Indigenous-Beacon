@@ -70,6 +70,9 @@ const LOG = [
       "Removed “educational resources” from the footer of every page, from the home-page hero, from the site’s social preview description and from the articles index description. We do not produce any. The footer now says what we actually do: explain Native American history, policy and life today from sources a reader can check.",
       "Corrected “Why We Exist”, which claimed our “educational resources give teachers and students access to accurate, Native-authored curriculum materials”. There are no such materials. The piece now says so and points a teacher at the sourcing instead.",
       "Corrected the home-page newsletter section, which promised “new stories, educational resources, and events” and invited readers to “sign up to receive our newsletter”. There is no newsletter and there are no events; the section now says that plainly and explains what the form does.",
+      "Made the sources under our articles clickable. They had been printed as plain text, so a reader who wanted to check a citation had to copy it into a search bar. Every link was tested before it went up; where we could not reach a site, the citation is left as plain text rather than pointed somewhere that might not load.",
+      "Replaced a Wikipedia link for Haaland v. Brackeen with the Supreme Court’s own opinion, and linked the Indian Child Welfare Act to the statute text.",
+      "Added a Sources block to the Land Back explainer, which named three statutes without giving a reader any way to check them.",
     ],
   },
   {

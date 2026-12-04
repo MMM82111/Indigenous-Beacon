@@ -214,10 +214,10 @@ function LanguageRevitalization() {
               Further Reading & Sources
             </h3>
             <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
-              <li>· Wôpanâak Language Reclamation Project — the effort to restore the Wampanoag language</li>
+              <li>· <a href="https://www.wlrp.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Wôpanâak Language Reclamation Project</a> — the effort to restore the Wampanoag language</li>
               <li>· Myaamia Center (Miami Tribe of Oklahoma) — Myaamia language and cultural revitalization</li>
-              <li>· Cherokee Nation Language Program — immersion school and online courses</li>
-              <li>· Advocates for Indigenous California Language Survival — master–apprentice program model</li>
+              <li>· <a href="https://language.cherokee.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Cherokee Nation Language Program</a> — immersion school and online courses</li>
+              <li>· <a href="https://www.aicls.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Advocates for Indigenous California Language Survival</a> — master–apprentice program model</li>
               <li>· National Indian Boarding School histories, including the Carlisle Indian Industrial School</li>
             </ul>
             <p className="mt-4 text-xs italic text-earth-light/50">

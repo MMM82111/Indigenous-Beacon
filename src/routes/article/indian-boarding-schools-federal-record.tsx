@@ -191,8 +191,8 @@ function BoardingSchoolsRecord() {
               Sources
             </h3>
             <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
-              <li>· U.S. Department of the Interior, Federal Indian Boarding School Initiative — https://www.bia.gov/service/federal-indian-boarding-school-initiative</li>
-              <li>· Volume I, Federal Indian Boarding School Initiative Investigative Report (May 2022) — https://www.bia.gov/sites/default/files/dup/inline-files/bsi_investigative_report_may_2022_508.pdf</li>
+              <li>· <a href="https://www.bia.gov/service/federal-indian-boarding-school-initiative" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">U.S. Department of the Interior, Federal Indian Boarding School Initiative</a></li>
+              <li>· <a href="https://www.bia.gov/sites/default/files/dup/inline-files/bsi_investigative_report_may_2022_508.pdf" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Volume I, Federal Indian Boarding School Initiative Investigative Report (May 2022)</a></li>
               <li>· Volume II, Federal Indian Boarding School Initiative Investigative Report (July 2024), referenced on the BIA initiative page above</li>
             </ul>
             <p className="mt-4 text-xs italic text-earth-light/50">

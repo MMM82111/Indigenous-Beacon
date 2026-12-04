@@ -319,6 +319,21 @@ function LandBackArticle() {
             </p>
           </div>
 
+          <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8">
+            <h3 className="mb-3 text-sm font-semibold tracking-wider uppercase text-earth">
+              Sources
+            </h3>
+            <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
+              <li>· <a href="https://www.law.cornell.edu/uscode/text/25/5101" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Indian Reorganization Act (1934), 25 U.S.C. § 5101</a> et seq.</li>
+              <li>· <a href="https://www.law.cornell.edu/uscode/text/43/1601" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Alaska Native Claims Settlement Act (1971), 43 U.S.C. § 1601</a> et seq.</li>
+              <li>· <a href="https://www.law.cornell.edu/uscode/text/25/1721" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Maine Indian Claims Settlement Act (1980), 25 U.S.C. § 1721</a> et seq.</li>
+              <li>· Pueblo Lands Act (1924) — cited in the text above. We have not linked it, because we could not find a stable official text to point a reader at.</li>
+            </ul>
+            <p className="mt-4 text-xs italic text-earth-light/50">
+              The land returns named in this piece are documented in the Interior Department announcements and tribal statements behind them. Where we could not verify a return, it is not in the article — see the correction above.
+            </p>
+          </div>
+
           <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8 text-center">
             <p className="text-sm italic text-earth-light/85">
               This article is part of The Indigenous Beacon's policy explainer series.
