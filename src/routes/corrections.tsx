@@ -73,6 +73,9 @@ const LOG = [
       "Made the sources under our articles clickable. They had been printed as plain text, so a reader who wanted to check a citation had to copy it into a search bar. Every link was tested before it went up; where we could not reach a site, the citation is left as plain text rather than pointed somewhere that might not load.",
       "Replaced a Wikipedia link for Haaland v. Brackeen with the Supreme Court’s own opinion, and linked the Indian Child Welfare Act to the statute text.",
       "Added a Sources block to the Land Back explainer, which named three statutes without giving a reader any way to check them.",
+      "“Why We Exist” still described four “content pillars”, two of which do not exist: it advertised curriculum resources “developed by Native educators, aligned with state and national standards” and live events and Q&amp;As. There are no curriculum materials, no events and no members’ area. The section now separates what we publish from what we have not built, and says so on both.",
+      "Removed a newsroom-employment percentage from “Why We Exist”. We could not trace the figure to a document a reader could open, so the piece now describes the finding without quoting a number.",
+      "Added Sources blocks to “Teaching Native History Beyond November” and “What Does It Mean to Be Native Today”, and replaced a two-thirds urban-population figure in the latter with a description of the finding.",
     ],
   },
   {

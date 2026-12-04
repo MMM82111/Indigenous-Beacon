@@ -167,7 +167,7 @@ function NativeIdentityArticle() {
             The Urban Native Reality
           </h2>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
-            More than two-thirds of Native Americans live in cities, not on reservations. This urban Native population is often invisible to the broader public — we are your neighbors, your coworkers, your classmates. But urban Natives face unique challenges: maintaining cultural connections away from tribal communities, accessing Indian Health Service benefits, and finding community in cities where Native populations are small and dispersed.
+            Most Native Americans live in cities and towns, not on reservations. This urban Native population is often invisible to the broader public — we are your neighbors, your coworkers, your classmates. But urban Natives face unique challenges: maintaining cultural connections away from tribal communities, accessing Indian Health Service benefits, and finding community in cities where Native populations are small and dispersed.
           </p>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
             Yet urban Native communities are vibrant and resilient. Organizations like the American Indian Center in Chicago, the Native American Community Center in Minneapolis, and the United American Indian Involvement in Los Angeles provide cultural programming, healthcare, and community connection for tens of thousands of urban Natives.
@@ -225,6 +225,19 @@ function NativeIdentityArticle() {
             <p className="mt-3 text-sm italic text-earth-light/85">
               The Indigenous Beacon is a Native-led digital media and education platform.
             </p>
+          </div>
+
+          <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8">
+            <h3 className="mb-3 text-sm font-semibold tracking-wider uppercase text-earth">
+              Sources
+            </h3>
+            <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
+              <li>· <a href="https://www.bia.gov/service/tribal-leaders-directory" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Bureau of Indian Affairs, Tribal Leaders Directory</a> — the current list of federally recognised tribal nations.</li>
+              <li>· <a href="https://nuifc.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">National Urban Indian Family Coalition</a> — research on the urban Native population.</li>
+              <li>· <a href="https://www.aicchicago.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">American Indian Center, Chicago</a></li>
+              <li>· <a href="https://www.maicnet.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Minneapolis American Indian Center</a></li>
+              <li>· <a href="https://www.uaii.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">United American Indian Involvement, Los Angeles</a></li>
+            </ul>
           </div>
 
           {/* CTA */}

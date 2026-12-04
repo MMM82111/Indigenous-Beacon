@@ -140,9 +140,11 @@ function WhyWeExistArticle() {
           </p>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
             The problem is not just <em>what</em> gets covered, but{" "}
-            <em>who</em> does the covering. Newsroom employment surveys have long put
-            Native American journalists at well under one percent of the
-            country's newsroom workforce. This
+            <em>who</em> does the covering. Native American journalists are a
+            vanishingly small share of the people employed in American
+            newsrooms — the annual diversity surveys that track the industry
+            have consistently reported Native Americans as among the smallest
+            groups in it. This
             means the vast majority of stories about Native communities are
             filtered through non-Native perspectives — well-intentioned but
             lacking the context, relationships, and cultural understanding that
@@ -190,10 +192,10 @@ function WhyWeExistArticle() {
 
           {/* Four Pillars, One Mission */}
           <h2 className="mb-6 text-2xl font-bold text-earth sm:text-3xl">
-            Four Pillars, One Mission
+            What We Publish — and What We Have Not Built
           </h2>
           <p className="mb-4 text-lg leading-relaxed text-earth-light/80">
-            Our content is organized around four interconnected pillars:
+            Two of these exist today. Two do not, and they are marked as such.
           </p>
 
           <div className="mb-8 space-y-6">
@@ -221,21 +223,23 @@ function WhyWeExistArticle() {
             </div>
             <div className="rounded-2xl border border-earth/10 bg-white p-6 shadow-sm">
               <h3 className="mb-2 text-xl font-bold text-earth">
-                Education &amp; Curriculum
+                Education &amp; Curriculum — not built
               </h3>
               <p className="text-base leading-relaxed text-earth-light/85">
-                Classroom-ready resources developed by Native educators, aligned
-                with state and national standards. We are building the curriculum
-                that we wish had been available when we were students.
+                There are no lesson plans, no curriculum packs and nothing
+                aligned to state or national standards, because none of it has
+                been made. We are not going to describe work we have not done.
+                What a teacher can use today is the sourcing under each piece.
               </p>
             </div>
             <div className="rounded-2xl border border-earth/10 bg-white p-6 shadow-sm">
               <h3 className="mb-2 text-xl font-bold text-earth">
-                Community &amp; Dialogue
+                Community &amp; Dialogue — not built
               </h3>
               <p className="text-base leading-relaxed text-earth-light/85">
-                Live events, Q&amp;As, and spaces for conversation where Native
-                voices lead and allies can learn how to show up meaningfully.
+                There are no events, no Q&amp;As and no members' area. There is
+                no way to talk to us other than email. When any of that
+                changes it will say so here.
               </p>
             </div>
           </div>
@@ -318,6 +322,18 @@ function WhyWeExistArticle() {
               platform. It has no members, no licensing deals and no grants yet.
               It runs on one-off contributions and on the time of the person who
               writes it.
+            </p>
+          </div>
+
+          <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8">
+            <h3 className="mb-3 text-sm font-semibold tracking-wider uppercase text-earth">
+              Sources
+            </h3>
+            <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
+              <li>· <a href="https://www.bia.gov/service/tribal-leaders-directory" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Bureau of Indian Affairs, Tribal Leaders Directory</a> — the recognition list behind the 574 figure.</li>
+            </ul>
+            <p className="mt-4 text-xs italic text-earth-light/50">
+              This piece is an essay about the publication itself, so its sources are few. The 574 figure is the Bureau of Indian Affairs’ own count of federally recognised tribal nations.
             </p>
           </div>
 

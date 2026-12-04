@@ -288,6 +288,19 @@ function TeachingNativeHistoryArticle() {
             </p>
           </div>
 
+          <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8">
+            <h3 className="mb-3 text-sm font-semibold tracking-wider uppercase text-earth">
+              Sources
+            </h3>
+            <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
+              <li>· <a href="https://www.bia.gov/service/tribal-leaders-directory" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Bureau of Indian Affairs, Tribal Leaders Directory</a> — the current list of federally recognised tribal nations.</li>
+              <li>· <a href="https://ncai.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">National Congress of American Indians</a> — research and advocacy on how Native history appears in state academic standards.</li>
+              <li>· <a href="https://native-land.ca/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Native-Land.ca</a> — the free territory-mapping tool recommended in the piece.</li>
+              <li>· <a href="https://illuminative.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">IllumiNative</a> — Native-led research and resources for educators.</li>
+              <li>· National Museum of the American Indian (americanindian.si.edu) — its education resources are named above. We have not linked it because the site answers automated checks with a bot test.</li>
+            </ul>
+          </div>
+
           {/* CTA */}
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <a
