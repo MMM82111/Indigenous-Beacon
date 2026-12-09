@@ -76,6 +76,7 @@ const LOG = [
       "“Why We Exist” still described four “content pillars”, two of which do not exist: it advertised curriculum resources “developed by Native educators, aligned with state and national standards” and live events and Q&amp;As. There are no curriculum materials, no events and no members’ area. The section now separates what we publish from what we have not built, and says so on both.",
       "Removed a newsroom-employment percentage from “Why We Exist”. We could not trace the figure to a document a reader could open, so the piece now describes the finding without quoting a number.",
       "Added Sources blocks to “Teaching Native History Beyond November” and “What Does It Mean to Be Native Today”, and replaced a two-thirds urban-population figure in the latter with a description of the finding.",
+      "Renamed the contribution button on all eight articles. It said “Support Our Mission”, which led to a payment page headed “Membership”. Every article now says “Contribute once” and states, under the button, that the payment page is run by Stripe and its headings still say “membership” and “monthly” — that they are wrong, that the charge is one-time and that nothing renews. The Stripe product names themselves have not yet been changed; the correction there is pending.",
     ],
   },
   {

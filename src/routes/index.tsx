@@ -727,7 +727,9 @@ function Home() {
           <p className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-earth-light/85">
             None of these are memberships, and none of them unlock anything.
             There is no members' area, no newsletter, no events and no licensing
-            yet. If any of that changes, this page will say so before it says
+            yet. The payment page is run by Stripe and its headings still say
+            &ldquo;membership&rdquo; and &ldquo;monthly&rdquo;: they are wrong,
+            you are charged once, and nothing renews. If any of that changes, this page will say so before it says
             anything else.
           </p>
         </div>

@@ -239,7 +239,7 @@ function IcwaAfterBrackeen() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-earth px-8 py-3.5 font-medium text-white shadow-lg transition-all hover:bg-earth-light hover:shadow-xl"
             >
-              Support Our Mission
+              Contribute once
               <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
               </svg>
@@ -251,6 +251,12 @@ function IcwaAfterBrackeen() {
               More Articles
             </Link>
           </div>
+          <p className="mx-auto mt-6 max-w-xl text-center text-xs leading-relaxed text-earth-light/85">
+            Contributions are one-time: you are charged once and nothing
+            renews. The payment page is run by Stripe and its headings still
+            say &ldquo;membership&rdquo; and &ldquo;monthly&rdquo;. They are
+            wrong. We are trying to get them changed.
+          </p>
         </div>
       </article>
 
