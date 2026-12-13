@@ -134,7 +134,7 @@ function TeachingNativeHistoryArticle() {
           <div className="mb-8 space-y-4">
             <div className="rounded-2xl border border-earth/10 bg-white p-6 shadow-sm">
               <h3 className="mb-2 text-lg font-bold text-earth">It reinforces a "past tense" narrative.</h3>
-              <p className="text-base leading-relaxed text-earth-light/85">Students learn that Native people existed before colonization, but they rarely learn about contemporary Native life. Reviews of state academic standards, including work by the National Congress of American Indians, have repeatedly found that required Native American history content tends to stop around 1900, so most students meet Native peoples only as historical figures. This reinforces the false narrative that Native peoples have "vanished" or exist only in museums.</p>
+              <p className="text-base leading-relaxed text-earth-light/85">Students learn that Native people existed before colonization, but they rarely learn about contemporary Native life. Reviews of state academic standards have repeatedly found that required Native American history content tends to stop around 1900, so most students meet Native peoples only as historical figures. This reinforces the false narrative that Native peoples have "vanished" or exist only in museums.</p>
             </div>
             <div className="rounded-2xl border border-earth/10 bg-white p-6 shadow-sm">
               <h3 className="mb-2 text-lg font-bold text-earth">It flattens diversity.</h3>
@@ -294,9 +294,10 @@ function TeachingNativeHistoryArticle() {
             </h3>
             <ul className="space-y-2 text-sm leading-relaxed text-earth-light/85">
               <li>· <a href="https://www.bia.gov/service/tribal-leaders-directory" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Bureau of Indian Affairs, Tribal Leaders Directory</a> — the current list of federally recognised tribal nations.</li>
-              <li>· <a href="https://ncai.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">National Congress of American Indians</a> — research and advocacy on how Native history appears in state academic standards.</li>
+              <li>· <a href="https://ncai.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">National Congress of American Indians</a> — the main national advocacy organisation for tribal nations.</li>
               <li>· <a href="https://native-land.ca/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">Native-Land.ca</a> — the free territory-mapping tool recommended in the piece.</li>
               <li>· <a href="https://illuminative.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-earth">IllumiNative</a> — Native-led research and resources for educators.</li>
+              <li>· On state academic standards we describe the finding rather than quoting a review, because we could not find one we could link you to and check.</li>
               <li>· National Museum of the American Indian (americanindian.si.edu) — its education resources are named above. We have not linked it because the site answers automated checks with a bot test.</li>
             </ul>
           </div>
