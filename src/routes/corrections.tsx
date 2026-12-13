@@ -57,6 +57,14 @@ const WITHDRAWN = [
 
 const LOG = [
   {
+    date: "9 December 2026",
+    entries: [
+      "Removed a promise of a series from “What Does It Mean to Be Native Today”. The piece opened by calling itself “the first in a four-part series” and closed by naming the next instalment, “Native Identity in the Age of DNA Tests and Tribal Enrollment”. There is no series and no second part. It now reads as a standalone piece and says so.",
+      "Removed an unsourced quotation from “Indigenous Language Revitalization”. It put the words “We are reclaiming what was always ours” in the mouth of the linguist Jessie Little Doe Baird, with no source anywhere in the article or its Sources block. Her documented role in the Wôpanâak revival and her MacArthur Fellowship remain; the quotation does not.",
+      "Added a line under every contribution button on the eight articles stating that the payment page is run by Stripe, that its headings still say “membership” and “monthly”, that they are wrong, and that the charge is one-time. The Stripe product names themselves have not yet been changed.",
+    ],
+  },
+  {
     date: "30 November 2026",
     entries: [
       "Removed a testimonial from the home page. It was a quote praising this site, attributed to “The Indigenous Beacon Editorial Team” and signed with the initials “TB”. There is no editorial team and nobody said it. The space now carries the sourcing rule the site is meant to run on.",

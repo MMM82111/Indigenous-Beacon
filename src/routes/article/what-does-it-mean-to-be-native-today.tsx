@@ -112,7 +112,7 @@ function NativeIdentityArticle() {
       <article className="section-padding">
         <div className="prose-custom mx-auto max-w-3xl">
           <p className="text-lg font-semibold italic leading-relaxed text-earth-light/80">
-            This is the first in a four-part series exploring what it means to be Native American in the 21st century.
+            What it means to be Native American in the 21st century — and why the question is harder than it looks.
           </p>
 
           <hr className="my-10 border-earth/10" />
@@ -220,7 +220,7 @@ function NativeIdentityArticle() {
 
           <div className="mb-10 rounded-2xl border border-earth/10 bg-cream-dark p-8 text-center">
             <p className="text-sm italic text-earth-light/85">
-              This is Part 1 of a four-part series. Next: "Native Identity in the Age of DNA Tests and Tribal Enrollment."
+              This is a standalone piece. There is no series: if a follow-up is published, it will appear in the articles index and in the RSS feed.
             </p>
             <p className="mt-3 text-sm italic text-earth-light/85">
               The Indigenous Beacon is a Native-led digital media and education platform.
